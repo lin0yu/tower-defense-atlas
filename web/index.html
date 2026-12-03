@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>灵脉大陆 · 塔防传说（网页试玩版）</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: radial-gradient(circle at 50% 30%, #141a2e 0%, #06080e 70%);
+    overflow: hidden;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "PingFang SC","Microsoft YaHei",sans-serif;
+    -webkit-user-select: none; user-select: none;
+  }
+  canvas {
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 0 60px rgba(120, 90, 255, 0.25), 0 0 0 1px rgba(255,255,255,0.06);
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+  <canvas id="game"></canvas>
+  <script src="assets.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
